@@ -7,7 +7,11 @@
   "description": "The Agile Cell for the Sovereign Website CRM, on account 4: its record (cell.json, now.md, backlog, board, chronicle, docs). Its product is crm.tool.sovereignweb.site.",
   "lead": "cl-4.crm.keeper@dinis",
   "maintainer": "conductor.c@SovereignWebsite.dinis",
-  "members": [],
+  "members": [
+    "cl-4.conductor.crm@dinis",
+    "cl-4.crm.pm@dinis",
+    "cl-4.crm.historian@dinis"
+  ],
   "status": "forming",
   "started": "",
   "ends": "",
