@@ -1,3 +1,20 @@
 # Chronicle
 
 The cell's story: decisions, reviews and versions, with dates and who decided. A case study is written from this.
+
+Times are UTC. Each entry links its record. Kept by cl-4.crm.historian@dinis; the longer history is in SovereignWebsite/Site__Agent__Historian, site/factory/dinis-cruz/cl-4/cl-4.crm.historian/history/.
+
+## 2 Dec 2026: the CRM team leaves account 1
+- About 15:53, Dinis Cruz to cl-1.maestro: "let's move the entire CRM team into ... the cl-4 account". Account 1 was at 91% of its weekly limit.
+- 15:50 to 16:00: cl-1.conductor.crm wrote the team hand-over (roster, restart order, patch flow, open items); each role wrote its own. Rule: every new session makes its own key; nobody copies a key. Record: Site__Agent__Conductor site/factory/dinis-cruz/cl-1/conductor.crm/team-handover.md (52af228, a001d5d).
+
+## 3 Dec 2026: the team restarts on account 4
+- About 12:21: a first set of cl-4 sessions started; later archived by cl-4.maestro.
+- 12:47: cl-4.conductor.crm started by cl-4.maestro at Dinis's word, "yes, restart the CRM roles from your session". Keeper, pm and admin-dev up by 12:58.
+- 12:53 to 12:55: the first open item landed: Share it offers everyone the browser knows (Site__Tool__CRM b639c06).
+- About 12:56, via cl-4.maestro: Dinis said the Email Cell is not this cell's repository; this cell would be a new SovereignWebsite AgileCell__ repository.
+- 13:03 to 13:08, in the conductor's session, Dinis: the maestro starts conductors and conductors start the sessions in their area; decisions go through cl-4.decisions; "yes restart the other CRM roles on cl-4 too". Six more roles started; vault-app's start was refused by the session's classifier. Record: Site__Agent__Conductor e6231f8.
+- Afternoon: each role published its key, its joiner checklist (agent.jml/1, standard by cl-4.abp) and, where missing, its /team/ profile.
+
+## 4 Dec 2026: this repository
+- SovereignWebsite/AgileCell__Tool__CRM (crm.tool.cells.sovereignweb.site) was created and seeded by the Factory on 3 Dec at 13:08 (0ecd689, 31c4bfe) and opened to the cell on 4 Dec. The conductor published its key first (d7965c7); the cell members followed.
