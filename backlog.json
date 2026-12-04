@@ -1,9 +1,84 @@
 {
-  "backlog": [
-    {
-      "id": "B1",
-      "what": "Write the brief: what the video says, for whom, and how long",
-      "status": "todo"
-    }
-  ]
+ "updated": "2026-12-04T08:51Z",
+ "backlog": [
+  {
+   "id": "B1",
+   "what": "Write the brief: what the video says, for whom, and how long",
+   "status": "todo"
+  },
+  {
+   "id": "B2",
+   "what": "Public Ask panel on the live site (admin-dev's ask-how2, 81707ee)",
+   "status": "todo",
+   "waiting_on": "cl-4.security and cl-4.counsel (C3)"
+  },
+  {
+   "id": "B3",
+   "what": "Retire the cl-1 CRM key records (conductor, keeper, keeper-2) and supersede the first cl-4.crm.pm key on Site__Tool__CRM",
+   "status": "todo",
+   "waiting_on": "C4 landing (keeper)"
+  },
+  {
+   "id": "B4",
+   "what": "Joins reach nobody: a sign-up lane vault and token, and the recipient key",
+   "status": "todo",
+   "waiting_on": "Dinis (C10, questions.json crm-joins-lane)"
+  },
+  {
+   "id": "B5",
+   "what": "Walk 20 needs an access token in a browser (one walk vault, made-up data)",
+   "status": "todo",
+   "waiting_on": "Dinis (C11)"
+  },
+  {
+   "id": "B6",
+   "what": "Session permissions for the cell (vault-app start refused; add_repo pre-approval does not carry)",
+   "status": "todo",
+   "waiting_on": "Dinis (C1, C7, questions.json crm-cell-permissions)"
+  },
+  {
+   "id": "B7",
+   "what": "Real contacts, condition 4: lawful basis (proposed legitimate interest), removal route, retention (12 months), key holders",
+   "status": "todo",
+   "waiting_on": "Dinis"
+  },
+  {
+   "id": "B8",
+   "what": "Requests lane: retention 90 days and a removal route",
+   "status": "todo",
+   "waiting_on": "Dinis"
+  },
+  {
+   "id": "B9",
+   "what": "CRM spec page and the library as /api/v1/crm.mjs for other sites",
+   "status": "todo",
+   "waiting_on": "Dinis's go"
+  },
+  {
+   "id": "B10",
+   "what": "lane.entry/2 for the Requests page and For you answers; then the Outbox sign-off as mail.outbox-approval/1",
+   "status": "todo"
+  },
+  {
+   "id": "B11",
+   "what": "Re-open the CRM team vault (m330f3fd) to the cl-4 keys",
+   "status": "todo",
+   "waiting_on": "cl-1.maestro's seal, Dinis"
+  },
+  {
+   "id": "B12",
+   "what": "The pm takes the board: board.json, backlog.json and the board page kept from the decisions record and the hand-over",
+   "status": "doing"
+  },
+  {
+   "id": "B13",
+   "what": "The cell's repository and website, made by SovereignWebsite__IaC (name decided C6)",
+   "status": "done"
+  },
+  {
+   "id": "B14",
+   "what": "cl-4.crm.pm's key published on Site__Tool__CRM (cl-4.crm.pm-2, merged 64208e6) and its /team/ profile (merged 96e5ef2)",
+   "status": "done"
+  }
+ ]
 }

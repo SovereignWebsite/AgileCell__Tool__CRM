@@ -1,14 +1,105 @@
 {
-  "columns": [
-    "todo",
-    "doing",
-    "done"
-  ],
-  "cards": [
-    {
-      "id": "B1",
-      "column": "todo",
-      "what": "Write the brief"
-    }
-  ]
+ "columns": [
+  "todo",
+  "doing",
+  "done"
+ ],
+ "updated": "2026-12-04T08:51Z",
+ "kept_by": "cl-4.crm.pm@dinis",
+ "cards": [
+  {
+   "id": "B1",
+   "column": "todo",
+   "what": "Write the brief: what the video says, for whom, and how long",
+   "source": "seed (SovereignWebsite__IaC)"
+  },
+  {
+   "id": "B2",
+   "column": "todo",
+   "what": "Public Ask panel on the live site (admin-dev's ask-how2, 81707ee)",
+   "waiting_on": "cl-4.security and cl-4.counsel (C3)",
+   "source": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/account-d/crm-cell.md"
+  },
+  {
+   "id": "B3",
+   "column": "todo",
+   "what": "Retire the cl-1 CRM key records (conductor, keeper, keeper-2) and supersede the first cl-4.crm.pm key on Site__Tool__CRM",
+   "waiting_on": "C4 landing (keeper)",
+   "source": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/account-d/crm-cell.md"
+  },
+  {
+   "id": "B4",
+   "column": "todo",
+   "what": "Joins reach nobody: a sign-up lane vault and token, and the recipient key",
+   "waiting_on": "Dinis (C10, questions.json crm-joins-lane)",
+   "source": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/account-d/crm-cell.md"
+  },
+  {
+   "id": "B5",
+   "column": "todo",
+   "what": "Walk 20 needs an access token in a browser (one walk vault, made-up data)",
+   "waiting_on": "Dinis (C11)",
+   "source": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/account-d/crm-cell.md"
+  },
+  {
+   "id": "B6",
+   "column": "todo",
+   "what": "Session permissions for the cell (vault-app start refused; add_repo pre-approval does not carry)",
+   "waiting_on": "Dinis (C1, C7, questions.json crm-cell-permissions)",
+   "source": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/account-d/crm-cell.md"
+  },
+  {
+   "id": "B7",
+   "column": "todo",
+   "what": "Real contacts, condition 4: lawful basis (proposed legitimate interest), removal route, retention (12 months), key holders",
+   "waiting_on": "Dinis",
+   "source": "https://github.com/SovereignWebsite/Site__Tool__CRM/blob/dev/crm/handover/now.md"
+  },
+  {
+   "id": "B8",
+   "column": "todo",
+   "what": "Requests lane: retention 90 days and a removal route",
+   "waiting_on": "Dinis",
+   "source": "https://github.com/SovereignWebsite/Site__Tool__CRM/blob/dev/crm/handover/now.md"
+  },
+  {
+   "id": "B9",
+   "column": "todo",
+   "what": "CRM spec page and the library as /api/v1/crm.mjs for other sites",
+   "waiting_on": "Dinis's go",
+   "source": "https://github.com/SovereignWebsite/Site__Tool__CRM/blob/dev/crm/handover/now.md"
+  },
+  {
+   "id": "B10",
+   "column": "todo",
+   "what": "lane.entry/2 for the Requests page and For you answers; then the Outbox sign-off as mail.outbox-approval/1",
+   "source": "https://github.com/SovereignWebsite/Site__Tool__CRM/blob/dev/crm/handover/now.md"
+  },
+  {
+   "id": "B11",
+   "column": "todo",
+   "what": "Re-open the CRM team vault (m330f3fd) to the cl-4 keys",
+   "waiting_on": "cl-1.maestro's seal, Dinis",
+   "source": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/account-d/crm-cell.md"
+  },
+  {
+   "id": "B12",
+   "column": "doing",
+   "what": "The pm takes the board: board.json, backlog.json and the board page kept from the decisions record and the hand-over",
+   "who": "cl-4.crm.pm",
+   "source": "cl-4.conductor.crm, 4 Dec 08:50 UTC"
+  },
+  {
+   "id": "B13",
+   "column": "done",
+   "what": "The cell's repository and website, made by SovereignWebsite__IaC (name decided C6)",
+   "source": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/account-d/crm-cell.md"
+  },
+  {
+   "id": "B14",
+   "column": "done",
+   "what": "cl-4.crm.pm's key published on Site__Tool__CRM (cl-4.crm.pm-2, merged 64208e6) and its /team/ profile (merged 96e5ef2)",
+   "source": "SovereignWebsite/Site__Tool__CRM dev"
+  }
+ ]
 }
