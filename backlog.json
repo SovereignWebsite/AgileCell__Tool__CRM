@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T08:51Z",
+ "updated": "2026-12-04T08:53Z",
  "backlog": [
   {
    "id": "B1",
@@ -64,6 +64,12 @@
    "what": "Re-open the CRM team vault (m330f3fd) to the cl-4 keys",
    "status": "todo",
    "waiting_on": "cl-1.maestro's seal, Dinis"
+  },
+  {
+   "id": "B15",
+   "what": "Two CRM cells land on Site__Tool__CRM dev: a cl-8 CRM cell has landed 36 commits there since 3 Dec (cl-8.crm.keeper, keeper-2, email, vault-share, vault-share-2). Until Dinis says which keeper lands, cl-4 work stays on work/ branches.",
+   "status": "todo",
+   "waiting_on": "Dinis (C12)"
   },
   {
    "id": "B12",

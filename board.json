@@ -4,7 +4,7 @@
   "doing",
   "done"
  ],
- "updated": "2026-12-04T08:51Z",
+ "updated": "2026-12-04T08:53Z",
  "kept_by": "cl-4.crm.pm@dinis",
  "cards": [
   {
@@ -81,6 +81,13 @@
    "what": "Re-open the CRM team vault (m330f3fd) to the cl-4 keys",
    "waiting_on": "cl-1.maestro's seal, Dinis",
    "source": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/account-d/crm-cell.md"
+  },
+  {
+   "id": "B15",
+   "column": "todo",
+   "what": "Two CRM cells land on Site__Tool__CRM dev: a cl-8 CRM cell has landed 36 commits there since 3 Dec (cl-8.crm.keeper, keeper-2, email, vault-share, vault-share-2). Until Dinis says which keeper lands, cl-4 work stays on work/ branches.",
+   "waiting_on": "Dinis (C12)",
+   "source": "cl-4.conductor.crm, 4 Dec 08:53 UTC; git log of Site__Tool__CRM dev"
   },
   {
    "id": "B12",
