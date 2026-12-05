@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T15:31Z",
+ "updated": "2026-12-05T15:32Z",
  "backlog": [
   {
    "id": "B1",
@@ -51,10 +51,10 @@
   },
   {
    "id": "B9",
-   "what": "U4 CRM spec page and /api/v1/crm.mjs, book site first: go once cl-4.security has read what the library exposes; no landing before",
-   "status": "todo",
-   "owner": "cl-4.crm.keeper (lands it), cl-4.security (gate)",
-   "waiting_on": "cl-4.security's read of the library"
+   "what": "U4 CRM spec page and /api/v1/crm.mjs, book site first: decided go with cl-4.security's conditions (a read-only, pure subset; no vault, key, send or network code). cl-4.crm.admin-dev builds on work/crm.admin-dev.u4; cl-4.security reads the exact head; then the keeper lands.",
+   "status": "doing",
+   "owner": "cl-4.crm.admin-dev (builds), cl-4.security (reads the head), cl-4.crm.keeper (lands)",
+   "waiting_on": "cl-4.security's read of the exact head, before landing"
   },
   {
    "id": "B10",
