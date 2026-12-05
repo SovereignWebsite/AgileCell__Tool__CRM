@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T15:26Z",
+ "updated": "2026-12-05T15:31Z",
  "backlog": [
   {
    "id": "B1",
@@ -44,15 +44,17 @@
   },
   {
    "id": "B8",
-   "what": "Requests lane: retention 90 days and a removal route",
+   "what": "U1 Requests lane: retention and a removal route (cl-4.decisions recommends c) no real contact on the lane now, then a) 90 days after counsel)",
    "status": "todo",
-   "waiting_on": "Dinis"
+   "owner": "Dinis",
+   "waiting_on": "Dinis (legal; questions.json crm-requests-retention)"
   },
   {
    "id": "B9",
-   "what": "CRM spec page and the library as /api/v1/crm.mjs for other sites",
+   "what": "U4 CRM spec page and /api/v1/crm.mjs, book site first: go once cl-4.security has read what the library exposes; no landing before",
    "status": "todo",
-   "waiting_on": "Dinis's go"
+   "owner": "cl-4.crm.keeper (lands it), cl-4.security (gate)",
+   "waiting_on": "cl-4.security's read of the library"
   },
   {
    "id": "B10",
@@ -70,6 +72,27 @@
    "what": "cl-4.crm.design-agencies: its brief",
    "status": "todo",
    "waiting_on": "Dinis"
+  },
+  {
+   "id": "B18",
+   "what": "U3 Relay B for the Ask panel (cl-4.decisions recommends a) SG/Vault only)",
+   "status": "todo",
+   "owner": "Dinis",
+   "waiting_on": "Dinis (money; questions.json crm-relay-b)"
+  },
+  {
+   "id": "B19",
+   "what": "U5 Browser tests in .github/workflows/crm-tests.yml (.github needs Dinis)",
+   "status": "todo",
+   "owner": "cl-4.crm.keeper",
+   "waiting_on": "cl-4.crm.keeper's request, then Dinis"
+  },
+  {
+   "id": "B20",
+   "what": "Items carried from account 8, one item for Dinis: g.maestro key, first vault, one key across repositories, browser-share-e2e, sender mailbox",
+   "status": "todo",
+   "owner": "Dinis",
+   "waiting_on": "Dinis (keys, real contacts, .github, mail; questions.json crm-carried-from-cl-8)"
   },
   {
    "id": "B15",

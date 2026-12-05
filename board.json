@@ -4,7 +4,7 @@
   "doing",
   "done"
  ],
- "updated": "2026-12-05T15:26Z",
+ "updated": "2026-12-05T15:31Z",
  "kept_by": "cl-4.crm.pm@dinis",
  "cards": [
   {
@@ -58,16 +58,18 @@
   {
    "id": "B8",
    "column": "todo",
-   "what": "Requests lane: retention 90 days and a removal route",
-   "waiting_on": "Dinis",
-   "source": "https://github.com/SovereignWebsite/Site__Tool__CRM/blob/dev/crm/handover/now.md"
+   "what": "U1 Requests lane: retention and a removal route (cl-4.decisions recommends c) no real contact on the lane now, then a) 90 days after counsel)",
+   "waiting_on": "Dinis (legal; questions.json crm-requests-retention)",
+   "source": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/account-d/crm-cell.md",
+   "owner": "Dinis"
   },
   {
    "id": "B9",
    "column": "todo",
-   "what": "CRM spec page and the library as /api/v1/crm.mjs for other sites",
-   "waiting_on": "Dinis's go",
-   "source": "https://github.com/SovereignWebsite/Site__Tool__CRM/blob/dev/crm/handover/now.md"
+   "what": "U4 CRM spec page and /api/v1/crm.mjs, book site first: go once cl-4.security has read what the library exposes; no landing before",
+   "waiting_on": "cl-4.security's read of the library",
+   "source": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/account-d/crm-cell.md",
+   "owner": "cl-4.crm.keeper (lands it), cl-4.security (gate)"
   },
   {
    "id": "B10",
@@ -88,6 +90,30 @@
    "what": "cl-4.crm.design-agencies: its brief",
    "waiting_on": "Dinis",
    "source": "cl-4.crm.conductor, 5 Dec 15:26 UTC (Dinis, 15:22 UTC)"
+  },
+  {
+   "id": "B18",
+   "column": "todo",
+   "what": "U3 Relay B for the Ask panel (cl-4.decisions recommends a) SG/Vault only)",
+   "waiting_on": "Dinis (money; questions.json crm-relay-b)",
+   "owner": "Dinis",
+   "source": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/account-d/crm-cell.md"
+  },
+  {
+   "id": "B19",
+   "column": "todo",
+   "what": "U5 Browser tests in .github/workflows/crm-tests.yml (.github needs Dinis)",
+   "waiting_on": "cl-4.crm.keeper's request, then Dinis",
+   "owner": "cl-4.crm.keeper",
+   "source": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/account-d/crm-cell.md"
+  },
+  {
+   "id": "B20",
+   "column": "todo",
+   "what": "Items carried from account 8, one item for Dinis: g.maestro key, first vault, one key across repositories, browser-share-e2e, sender mailbox",
+   "waiting_on": "Dinis (keys, real contacts, .github, mail; questions.json crm-carried-from-cl-8)",
+   "owner": "Dinis",
+   "source": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/account-d/crm-cell.md"
   },
   {
    "id": "B15",
