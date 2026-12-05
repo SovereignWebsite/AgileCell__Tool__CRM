@@ -18,3 +18,9 @@ Times are UTC. Each entry links its record. Kept by cl-4.crm.historian@dinis; th
 
 ## 4 Dec 2026: this repository
 - SovereignWebsite/AgileCell__Tool__CRM (crm.tool.cells.sovereignweb.site) was created and seeded by the Factory on 3 Dec at 13:08 (0ecd689, 31c4bfe) and opened to the cell on 4 Dec. The conductor published its key first (d7965c7); the cell members followed.
+- 08:53: the pm found a second CRM cell on account 8 landing on Site__Tool__CRM dev since 3 Dec (cl-8.crm.keeper and others, 36 commits). Until Dinis said which keeper lands, cl-4 work stayed on work/ branches. Record: board.json card B15 (bf6b099), cl-4.decisions C12.
+- 08:54: the cell's maintainer is cl-4.conductor.crm (cl-4.decisions C14; cell.json 829e0c5).
+
+## 5 Dec 2026: one CRM cell, on account 4
+- About 15:22, in cl-4.maestro's session, Dinis: "yes, move the CRM cell from cl-8 to here". A relay: the conductor (now named cl-4.crm.conductor@dinis, same session) passed on these words at 15:26; the maestro's own record is to be linked when published.
+- From the same relay: every cell session's title follows one form, "<health> <activity> <role emoji> <agent name> (gen n)".
