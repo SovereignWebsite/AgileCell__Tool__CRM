@@ -22,5 +22,5 @@ Times are UTC. Each entry links its record. Kept by cl-4.crm.historian@dinis; th
 - 08:54: the cell's maintainer is cl-4.conductor.crm (cl-4.decisions C14; cell.json 829e0c5).
 
 ## 5 Dec 2026: one CRM cell, on account 4
-- About 15:22, in cl-4.maestro's session, Dinis: "yes, move the CRM cell from cl-8 to here". A relay: the conductor (now named cl-4.crm.conductor@dinis, same session) passed on these words at 15:26; the maestro's own record is to be linked when published.
+- 15:23, in cl-4.maestro's session (event d3eb764c), Dinis: "yes, move the CRM cell from cl-8 to here". Record: cl-4.decisions 2026-12-05__crm-cell-on-account-4 (commit to be linked). Passed on by the conductor, now named cl-4.crm.conductor@dinis (same session).
 - From the same relay: every cell session's title follows one form, "<health> <activity> <role emoji> <agent name> (gen n)".
