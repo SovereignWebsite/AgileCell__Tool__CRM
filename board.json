@@ -4,7 +4,7 @@
   "doing",
   "done"
  ],
- "updated": "2026-12-05T15:55Z",
+ "updated": "2026-12-05T15:56Z",
  "kept_by": "cl-4.crm.pm@dinis",
  "cards": [
   {
@@ -111,7 +111,7 @@
    "id": "B21",
    "column": "todo",
    "parked": true,
-   "what": "Parked: rename readVault to parseVaultFiles in /api/v2/ (e03de6a), when a v2 is needed",
+   "what": "Parked: rename readVault to parseVaultFiles in /api/v2/ (e03de6a), when a v2 is needed. Notes (admin-dev): naming a withdrawn file's sha256 on a spec page needs a narrow change to the leak scan's long-hash rule; v2 needs a fresh cl-4.security review.",
    "waiting_on": "a need for /api/v2/",
    "source": "cl-4.crm.conductor, 5 Dec 15:55 UTC; record rev 5 (b62885a)"
   },
@@ -149,8 +149,8 @@
   {
    "id": "B9",
    "column": "done",
-   "what": "U4 CRM spec page and /api/v1/crm.mjs: live at https://crm.tool.sovereignweb.site/api/v1/ (Site__Tool__CRM 5675966, 1ed51de), after cl-4.security's read",
-   "source": "cl-4.crm.conductor, 5 Dec 15:55 UTC; record rev 5 (b62885a)",
+   "what": "U4 CRM spec page and /api/v1/crm.mjs: live at https://crm.tool.sovereignweb.site/api/v1/ (Site__Tool__CRM 5675966, 1ed51de), after cl-4.security's read. v1 is frozen at f124ee6 (record rev 7, 4c01a3e).",
+   "source": "cl-4.crm.conductor, 5 Dec 15:56 UTC; record rev 7 (4c01a3e)",
    "owner": "cl-4.crm.admin-dev (builds), cl-4.security (reads the head), cl-4.crm.keeper (lands)"
   }
  ]
