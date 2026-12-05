@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T08:53Z",
+ "updated": "2026-12-05T15:26Z",
  "backlog": [
   {
    "id": "B1",
@@ -66,10 +66,15 @@
    "waiting_on": "cl-1.maestro's seal, Dinis"
   },
   {
-   "id": "B15",
-   "what": "Two CRM cells land on Site__Tool__CRM dev: a cl-8 CRM cell has landed 36 commits there since 3 Dec (cl-8.crm.keeper, keeper-2, email, vault-share, vault-share-2). Until Dinis says which keeper lands, cl-4 work stays on work/ branches.",
+   "id": "B17",
+   "what": "cl-4.crm.design-agencies: its brief",
    "status": "todo",
-   "waiting_on": "Dinis (C12)"
+   "waiting_on": "Dinis"
+  },
+  {
+   "id": "B15",
+   "what": "Settled: Dinis moved the CRM cell from cl-8 to cl-4 (5 Dec 15:22 UTC); cl-4.crm.keeper is the one keeper of Site__Tool__CRM dev (C12).",
+   "status": "done"
   },
   {
    "id": "B12",
@@ -84,6 +89,11 @@
   {
    "id": "B14",
    "what": "cl-4.crm.pm's key published on Site__Tool__CRM (cl-4.crm.pm-2, merged 64208e6) and its /team/ profile (merged 96e5ef2)",
+   "status": "done"
+  },
+  {
+   "id": "B16",
+   "what": "New cl-4 roles from the cl-8 cell: cl-4.crm.email, cl-4.crm.vault-share, cl-4.crm.design-agencies",
    "status": "done"
   }
  ]

@@ -4,7 +4,7 @@
   "doing",
   "done"
  ],
- "updated": "2026-12-04T08:53Z",
+ "updated": "2026-12-05T15:26Z",
  "kept_by": "cl-4.crm.pm@dinis",
  "cards": [
   {
@@ -83,11 +83,17 @@
    "source": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/account-d/crm-cell.md"
   },
   {
-   "id": "B15",
+   "id": "B17",
    "column": "todo",
-   "what": "Two CRM cells land on Site__Tool__CRM dev: a cl-8 CRM cell has landed 36 commits there since 3 Dec (cl-8.crm.keeper, keeper-2, email, vault-share, vault-share-2). Until Dinis says which keeper lands, cl-4 work stays on work/ branches.",
-   "waiting_on": "Dinis (C12)",
-   "source": "cl-4.conductor.crm, 4 Dec 08:53 UTC; git log of Site__Tool__CRM dev"
+   "what": "cl-4.crm.design-agencies: its brief",
+   "waiting_on": "Dinis",
+   "source": "cl-4.crm.conductor, 5 Dec 15:26 UTC (Dinis, 15:22 UTC)"
+  },
+  {
+   "id": "B15",
+   "column": "done",
+   "what": "Settled: Dinis moved the CRM cell from cl-8 to cl-4 (5 Dec 15:22 UTC); cl-4.crm.keeper is the one keeper of Site__Tool__CRM dev (C12).",
+   "source": "cl-4.crm.conductor, 5 Dec 15:26 UTC (Dinis, 15:22 UTC)"
   },
   {
    "id": "B12",
@@ -107,6 +113,12 @@
    "column": "done",
    "what": "cl-4.crm.pm's key published on Site__Tool__CRM (cl-4.crm.pm-2, merged 64208e6) and its /team/ profile (merged 96e5ef2)",
    "source": "SovereignWebsite/Site__Tool__CRM dev"
+  },
+  {
+   "id": "B16",
+   "column": "done",
+   "what": "New cl-4 roles from the cl-8 cell: cl-4.crm.email, cl-4.crm.vault-share, cl-4.crm.design-agencies",
+   "source": "cl-4.crm.conductor, 5 Dec 15:26 UTC (Dinis, 15:22 UTC)"
   }
  ]
 }
