@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T15:39Z",
+ "updated": "2026-12-05T15:55Z",
  "backlog": [
   {
    "id": "B1",
@@ -50,13 +50,6 @@
    "waiting_on": "Dinis (legal; questions.json crm-requests-retention)"
   },
   {
-   "id": "B9",
-   "what": "U4 CRM spec page and /api/v1/crm.mjs, book site first: decided go with cl-4.security's conditions (a read-only, pure subset; no vault, key, send or network code). cl-4.crm.admin-dev builds on work/crm.admin-dev.u4; cl-4.security reads the exact head; then the keeper lands.",
-   "status": "doing",
-   "owner": "cl-4.crm.admin-dev (builds), cl-4.security (reads the head), cl-4.crm.keeper (lands)",
-   "waiting_on": "cl-4.security's read of the exact head, before landing"
-  },
-  {
    "id": "B10",
    "what": "lane.entry/2 for the Requests page and For you answers; then the Outbox sign-off as mail.outbox-approval/1",
    "status": "todo"
@@ -95,6 +88,13 @@
    "waiting_on": "Dinis (keys, real contacts, .github, mail; questions.json crm-carried-from-cl-8)"
   },
   {
+   "id": "B21",
+   "what": "Parked: rename readVault to parseVaultFiles in /api/v2/ (e03de6a), when a v2 is needed",
+   "status": "todo",
+   "parked": true,
+   "waiting_on": "a need for /api/v2/"
+  },
+  {
    "id": "B15",
    "what": "Settled: Dinis moved the CRM cell from cl-8 to cl-4 (5 Dec 15:22 UTC); cl-4.crm.keeper is the one keeper of Site__Tool__CRM dev (C12).",
    "status": "done"
@@ -118,6 +118,12 @@
    "id": "B16",
    "what": "New cl-4 roles from the cl-8 cell: cl-4.crm.email, cl-4.crm.vault-share, cl-4.crm.design-agencies",
    "status": "done"
+  },
+  {
+   "id": "B9",
+   "what": "U4 CRM spec page and /api/v1/crm.mjs: live at https://crm.tool.sovereignweb.site/api/v1/ (Site__Tool__CRM 5675966, 1ed51de), after cl-4.security's read",
+   "status": "done",
+   "owner": "cl-4.crm.admin-dev (builds), cl-4.security (reads the head), cl-4.crm.keeper (lands)"
   }
  ]
 }

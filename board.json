@@ -4,7 +4,7 @@
   "doing",
   "done"
  ],
- "updated": "2026-12-05T15:39Z",
+ "updated": "2026-12-05T15:55Z",
  "kept_by": "cl-4.crm.pm@dinis",
  "cards": [
   {
@@ -64,14 +64,6 @@
    "owner": "Dinis"
   },
   {
-   "id": "B9",
-   "column": "doing",
-   "what": "U4 CRM spec page and /api/v1/crm.mjs, book site first: decided go with cl-4.security's conditions (a read-only, pure subset; no vault, key, send or network code). cl-4.crm.admin-dev builds on work/crm.admin-dev.u4; cl-4.security reads the exact head; then the keeper lands.",
-   "waiting_on": "cl-4.security's read of the exact head, before landing",
-   "source": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/account-d/records/2026-12-05__crm-u4-spec-page-and-library.json",
-   "owner": "cl-4.crm.admin-dev (builds), cl-4.security (reads the head), cl-4.crm.keeper (lands)"
-  },
-  {
    "id": "B10",
    "column": "todo",
    "what": "lane.entry/2 for the Requests page and For you answers; then the Outbox sign-off as mail.outbox-approval/1",
@@ -116,6 +108,14 @@
    "source": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/account-d/crm-cell.md"
   },
   {
+   "id": "B21",
+   "column": "todo",
+   "parked": true,
+   "what": "Parked: rename readVault to parseVaultFiles in /api/v2/ (e03de6a), when a v2 is needed",
+   "waiting_on": "a need for /api/v2/",
+   "source": "cl-4.crm.conductor, 5 Dec 15:55 UTC; record rev 5 (b62885a)"
+  },
+  {
    "id": "B15",
    "column": "done",
    "what": "Settled: Dinis moved the CRM cell from cl-8 to cl-4 (5 Dec 15:22 UTC); cl-4.crm.keeper is the one keeper of Site__Tool__CRM dev (C12).",
@@ -145,6 +145,13 @@
    "column": "done",
    "what": "New cl-4 roles from the cl-8 cell: cl-4.crm.email, cl-4.crm.vault-share, cl-4.crm.design-agencies",
    "source": "cl-4.crm.conductor, 5 Dec 15:26 UTC (Dinis, 15:22 UTC)"
+  },
+  {
+   "id": "B9",
+   "column": "done",
+   "what": "U4 CRM spec page and /api/v1/crm.mjs: live at https://crm.tool.sovereignweb.site/api/v1/ (Site__Tool__CRM 5675966, 1ed51de), after cl-4.security's read",
+   "source": "cl-4.crm.conductor, 5 Dec 15:55 UTC; record rev 5 (b62885a)",
+   "owner": "cl-4.crm.admin-dev (builds), cl-4.security (reads the head), cl-4.crm.keeper (lands)"
   }
  ]
 }
