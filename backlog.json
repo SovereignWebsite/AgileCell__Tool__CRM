@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T15:32Z",
+ "updated": "2026-12-05T15:39Z",
  "backlog": [
   {
    "id": "B1",
@@ -82,10 +82,10 @@
   },
   {
    "id": "B19",
-   "what": "U5 Browser tests in .github/workflows/crm-tests.yml (.github needs Dinis)",
+   "what": "U5 Browser tests in .github/workflows/crm-tests.yml: the keeper's decision request is in (Site__Tool__CRM 917f56c, crm/team/cl-4.crm.keeper/decisions/2026-12-05__crm-ci-more-browser-tests.json; change on work/crm.keeper.ci-tests c39f464)",
    "status": "todo",
    "owner": "cl-4.crm.keeper",
-   "waiting_on": "cl-4.crm.keeper's request, then Dinis"
+   "waiting_on": "Dinis (.github)"
   },
   {
    "id": "B20",

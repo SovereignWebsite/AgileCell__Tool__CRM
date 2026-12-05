@@ -4,7 +4,7 @@
   "doing",
   "done"
  ],
- "updated": "2026-12-05T15:32Z",
+ "updated": "2026-12-05T15:39Z",
  "kept_by": "cl-4.crm.pm@dinis",
  "cards": [
   {
@@ -102,10 +102,10 @@
   {
    "id": "B19",
    "column": "todo",
-   "what": "U5 Browser tests in .github/workflows/crm-tests.yml (.github needs Dinis)",
-   "waiting_on": "cl-4.crm.keeper's request, then Dinis",
+   "what": "U5 Browser tests in .github/workflows/crm-tests.yml: the keeper's decision request is in (Site__Tool__CRM 917f56c, crm/team/cl-4.crm.keeper/decisions/2026-12-05__crm-ci-more-browser-tests.json; change on work/crm.keeper.ci-tests c39f464)",
+   "waiting_on": "Dinis (.github)",
    "owner": "cl-4.crm.keeper",
-   "source": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/account-d/crm-cell.md"
+   "source": "cl-4.crm.keeper, 5 Dec 15:38 UTC"
   },
   {
    "id": "B20",
