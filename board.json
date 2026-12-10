@@ -4,7 +4,7 @@
   "doing",
   "done"
  ],
- "updated": "2026-12-05T15:56Z",
+ "updated": "2026-12-10T23:50Z",
  "kept_by": "cl-4.crm.pm@dinis",
  "cards": [
   {
@@ -153,5 +153,8 @@
    "source": "cl-4.crm.conductor, 5 Dec 15:56 UTC; record rev 7 (4c01a3e)",
    "owner": "cl-4.crm.admin-dev (builds), cl-4.security (reads the head), cl-4.crm.keeper (lands)"
   }
+ ],
+ "rules": [
+  "Team rule (Dinis, 10 Dec, relayed 11 Dec 00:00 UTC): no agent attaches to the maestro homes, Site__Agent__Maestro and every Site__Agent__Maestro__Claude__<n>: no add_repo, clone, fetch or source. For text from one, ask cl-4.maestro (gen 5, session_015gaHdctE7VWXTN63e44Kx8)."
  ]
 }

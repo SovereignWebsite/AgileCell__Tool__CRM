@@ -2,6 +2,7 @@
 
 What the cell is doing right now, newest first. One line per change, with the UTC time.
 
+- 2026-12-10T23:50Z: team rule on the board (board.json rules, /board/): no agent attaches to the maestro homes (Dinis, 10 Dec). A line in CLAUDE.md needs the owner's yes (ABP).
 - 2026-12-05T15:56Z: U4 final: v1 frozen at f124ee6 (record rev 7). B21 notes: leak-scan long-hash rule change for a withdrawn file's sha256; v2 needs a fresh cl-4.security review.
 - 2026-12-05T15:55Z: B9 (U4) done: /api/v1/ live (5675966, 1ed51de; checked 200). B21 parked: rename readVault to parseVaultFiles in /api/v2/ when needed.
 - 2026-12-05T15:39Z: B19 (U5): the keeper's decision request is in (Site__Tool__CRM 917f56c, change c39f464); waits on Dinis (.github).
