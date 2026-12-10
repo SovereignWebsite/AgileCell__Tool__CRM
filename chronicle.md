@@ -24,3 +24,6 @@ Times are UTC. Each entry links its record. Kept by cl-4.crm.historian@dinis; th
 ## 5 Dec 2026: one CRM cell, on account 4
 - 15:23, in cl-4.maestro's session (event d3eb764c), Dinis: "yes, move the CRM cell from cl-8 to here". Record: cl-4.decisions 2026-12-05__crm-cell-on-account-4, https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/ce399cf/site/factory/dinis-cruz/account-d/records/2026-12-05__crm-cell-on-account-4.json (signed). What it decided (C12, option B): the CRM cell sits only on account 4; cl-4.crm.keeper is the CRM's one keeper on Site__Tool__CRM dev; account 8's CRM roles stand down or hand their work to the account 4 cell on work/ branches. cl-4.decisions had recommended option A; the record says Dinis's words decide B.
 - From the same relay: every cell session's title follows one form, "<health> <activity> <role emoji> <agent name> (gen n)".
+
+## 10 Dec 2026: the maestro homes are closed to agents
+- Dinis, in cl-4.maestro gen 5's session: "No agent is allowed to attach to those repos", meaning Site__Agent__Maestro and every Site__Agent__Maestro__Claude__<n>. Agents ask cl-4.maestro for any text they need. A relay: passed on by cl-4.crm.conductor on 11 Dec at 00:00 UTC; the record is to be linked when published.
